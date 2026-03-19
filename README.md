@@ -1,2 +1,2 @@
 # HawkTUI
-just another terminal TUI.
+just another terminal TUI(Terminal User Interface).
